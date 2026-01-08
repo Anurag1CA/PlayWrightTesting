@@ -1,0 +1,50 @@
+Test Case ID	Module	Page/Section	Action	Test Data	Expected Result	Priority	Status	Notes
+TC-001	Login	Login Page	Navigate to login page	URL: https://admin.onechanneladmin.com/signin?returnUrl=%2F	Login page should load successfully	High		
+TC-002	Login	Login Page	Enter email address	Email: admin@onechanneladmin.com	Email field should be filled	High		
+TC-003	Login	Login Page	Enter password	Password: 8h<V;71U:AzSBjY	Password field should be filled	High		
+TC-004	Login	Login Page	Click Login button		User should be redirected to dashboard	High		
+TC-005	Fulfillment	Navigation	Click Fulfillment button		Fulfillment menu should open	High		
+TC-006	Fulfillment	Navigation	Click Rentals link		Should navigate to Rentals page	High		
+TC-007	Fulfillment	Rentals Page	Click Rental Order button		Rental Order section/page should open	High		
+TC-008	Fulfillment	Rental Order Page	Click Create Order button		Create Order dialog/modal should appear	High		
+TC-009	Fulfillment	Create Order Dialog	Click on Walk-In Order text		Walk-In Order options should appear	High		
+TC-010	Fulfillment	Create Order Dialog	Select Walk-In Order option	Order Type: Walk-In Order	Walk-In Order should be selected	High		
+TC-011	Fulfillment	Create Order Dialog	Click Continue button		Should navigate to customer information form	High		
+TC-012	Fulfillment	Customer Information Form	Enter full name	Full Name: Anurag	Full name field should be filled	High		
+TC-013	Fulfillment	Customer Information Form	Enter email address	Email: admin@onechanneladmin.com	Email field should be filled	High		
+TC-014	Fulfillment	Customer Information Form	Enter address	Address: Texas , Usa	Address field should be filled	High		
+TC-015	Fulfillment	Customer Information Form	Select date (if visible)	Date: 15/06/ (current date)	Date should be selected	Medium		This step is conditional
+TC-016	Fulfillment	Customer Information Form	Click Confirm button (if date selected)		Date should be confirmed	Medium		Only if date was selected
+TC-017	Fulfillment	Customer Information Form	Enter weight	Weight: 180 lbs	Weight field should be filled	High		
+TC-018	Fulfillment	Customer Information Form	Click on relationship field		Relationship dropdown should open	High		
+TC-019	Fulfillment	Customer Information Form	Select relationship	Relationship: Sibling	Relationship should be selected	High		
+TC-020	Fulfillment	Customer Information Form	Click on Doctor/Healthcare Provider field		Doctor field should be active	High		
+TC-021	Fulfillment	Customer Information Form	Enter phone number	Phone: 123456789	Phone field should be filled	High		
+TC-022	Fulfillment	Customer Information Form	Click Continue button		Should navigate to product selection page	High		
+TC-023	Fulfillment	Product Selection Page	Click Continue button		Product selection dialog should appear	High		
+TC-024	Fulfillment	Product Selection Dialog	Click on product	Product: Air Lift 57205 LoadLifter	Product should be selected	High		
+TC-025	Fulfillment	Product Selection Dialog	Click Yes button		Product selection should be confirmed	High		
+TC-026	Fulfillment	Product Configuration	Click on serial number	Serial Number: 4564	Serial number should be selected	High		
+TC-027	Fulfillment	Product Configuration	Click on location	Location: tryy	Location should be selected	High		
+TC-028	Fulfillment	Product Configuration	Click Add to Cart button		Product should be added to cart	High		
+TC-029	Fulfillment	Checkout Process	Click Continue button (first)		Should proceed to next checkout step	High		
+TC-030	Fulfillment	Checkout Process	Click Continue button (second)		Should proceed to next checkout step	High		
+TC-031	Fulfillment	Checkout Process	Enter customer name (if field appears)	Customer Name: (if required)	Customer name field should be filled	Medium		This step is conditional
+TC-032	Fulfillment	Checkout Process	Click Continue button (third)		Should proceed to order creation page	High		
+TC-033	Fulfillment	Order Creation	Click Create Order button		Order should be created successfully	High		
+TC-034	Fulfillment	Order Confirmation	Verify success message	Message: Order created successfully.	Success message should be displayed	High		
+TC-035	Fulfillment	Orders Page	Click Orders button		Should navigate to Orders page	High		
+TC-036	Fulfillment	Orders Page	Wait for orders list to load		Orders list should be displayed	High		
+TC-037	Fulfillment	Orders Page	Click on order link (newly created order)	Order Pattern: -000XXX	Order details page should open	High		
+TC-038	Fulfillment	Order Details Page	Click Fulfillment button		Fulfillment menu/dialog should open	High		
+TC-039	Fulfillment	Order Details Page	Click Continue Shipping button		Shipping section should appear	High		
+TC-040	Fulfillment	Shipping Section	Click on shipping method dropdown		Shipping method dropdown should open	High		
+TC-041	Fulfillment	Shipping Section	Select shipping method	Shipping Method: Shipping	Shipping method should be selected	High		
+TC-042	Fulfillment	Shipping Section	Click Add Manual Tracking button		Tracking form should appear	High		
+TC-043	Fulfillment	Tracking Form	Enter tracking number	Tracking Number: 1234	Tracking number field should be filled	High		
+TC-044	Fulfillment	Tracking Form	Click on carrier dropdown		Carrier dropdown should open	High		
+TC-045	Fulfillment	Tracking Form	Select carrier	Carrier: UPS	Carrier should be selected	High		
+TC-046	Fulfillment	Shipping Section	Click Mark Shipping In Transit button		Confirmation dialog should appear	High		
+TC-047	Fulfillment	Confirmation Dialog	Click Yes button		Shipping should be marked as in transit	High		
+TC-048	Fulfillment	Order Details Page	Click close button (if visible)		Fulfillment dialog should close	Low		This step is conditional
+

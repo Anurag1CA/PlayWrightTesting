@@ -1,0 +1,53 @@
+Test Case ID	Module	Page/Section	Action	Test Data	Expected Result	Priority	Status	Notes
+TC-001	Login	Login Page	Navigate to login page	URL: https://admin.onechanneladmin.com/signin?returnUrl=%2F	Login page should load successfully	High		
+TC-002	Login	Login Page	Enter email address	Email: admin@onechanneladmin.com	Email field should be filled	High		
+TC-003	Login	Login Page	Enter password	Password: 8h<V;71U:AzSBjY	Password field should be filled	High		
+TC-004	Login	Login Page	Click Login button		User should be redirected to dashboard	High		
+TC-005	Fulfillment	Navigation	Click Fulfillment button		Fulfillment menu should open	High		
+TC-006	Fulfillment	Navigation	Click Orders link		Should navigate to Orders page	High		
+TC-007	Fulfillment	Orders Page	Verify Orders page loaded		Orders page URL should contain /fulfill.*orders/	High		
+TC-008	Fulfillment	Orders Page	Click Add New button		Add New menu should open	High		
+TC-009	Fulfillment	Orders Page	Select order type	Order Type: SO - D2C Order	Order form should load	High		
+TC-010	Fulfillment	Order Form	Select SKU dropdown		SKU dropdown should open	High		
+TC-011	Fulfillment	Order Form	Search for SKU	SKU: AIR_LIFT57205	SKU options should filter	High		
+TC-012	Fulfillment	Order Form	Select SKU option	SKU: AIR_LIFT57205	SKU should be selected	High		
+TC-013	Fulfillment	Order Form	Click Add Product button		Product should be added to the table	High		
+TC-014	Fulfillment	Order Form	Click on product in table	Product: AIR_LIFT57205	Product should be selected	High		
+TC-015	Fulfillment	Order Form	Select User searchbox		User searchbox should be active	High		
+TC-016	Fulfillment	Order Form	Search for user	User: admin	User options should filter	High		
+TC-017	Fulfillment	Order Form	Select user option	User: admin@onechanneladmin.com	User should be selected	High		
+TC-018	Fulfillment	Order Form	Select Payment Details dropdown		Payment Details dropdown should open	High		
+TC-019	Fulfillment	Order Form	Select payment details option	Payment: Pay Later	Payment details should be selected	High		
+TC-020	Fulfillment	Order Form	Select Payment Method dropdown		Payment Method dropdown should open	High		
+TC-021	Fulfillment	Order Form	Select Full Amount option		Full Amount should be selected	High		
+TC-022	Fulfillment	Order Form	Select Choose Method option		Choose Method dropdown should open	High		
+TC-023	Fulfillment	Order Form	Select payment method	Method: Pay with cash	Payment method should be selected	High		
+TC-024	Fulfillment	Order Form	Click Create Order button (first time)		Product configuration modal should appear	High		
+TC-025	Fulfillment	Product Configuration Modal	Verify product configuration modal appeared		Modal should be visible	High		
+TC-026	Fulfillment	Product Configuration Modal	Click on product text	Product: AIR_LIFT57205	Product should be selected	High		
+TC-027	Fulfillment	Product Configuration Modal	Select warehouse	Warehouse: FL WAREHOUSE - WH	Warehouse should be selected	High		
+TC-028	Fulfillment	Product Configuration Modal	Click warehouse checkbox		Checkbox should be checked	High		
+TC-029	Fulfillment	Product Configuration Modal	Select catalog	Catalog: Catalog Default - default	Catalog should be selected	High		
+TC-030	Fulfillment	Product Configuration Modal	Click Apply button		Configuration should be saved	High		
+TC-031	Fulfillment	Order Form	Click Create Order button (final)		Order should be created successfully	High		
+TC-032	Fulfillment	Orders Page	Verify redirect to Orders page		Should be redirected to Orders page	High		
+TC-033	Fulfillment	Orders Page	Find newly created order		Order should be visible in the orders list (pattern: -000771 D2C or similar)	High		
+TC-034	Fulfillment	Orders Page	Click on the newly created order		Order details page should open	High		
+TC-035	Fulfillment	Order Details Page	Click Fulfillment button		Fulfillment menu/dialog should open	High		
+TC-036	Fulfillment	Order Details Page	Click Continue Shipping button (if available)		Shipping section should appear (optional for D2C orders)	Medium		This step may be skipped for D2C orders
+TC-037	Fulfillment	Order Details Page	Verify shipping section is visible		Shipping section should be visible (if Continue Shipping was clicked)	Medium		Only if shipping section exists
+TC-038	Fulfillment	Order Details Page	Select shipping type dropdown		Shipping type dropdown should open	Medium		Only if shipping section exists
+TC-039	Fulfillment	Order Details Page	Select shipping type	Type: Shipping	Shipping type should be selected	Medium		Only if shipping section exists
+TC-040	Fulfillment	Order Details Page	Click Add Manual Tracking button		Tracking form should appear	Medium		Only if shipping section exists
+TC-041	Fulfillment	Order Details Page	Enter tracking number	Tracking: test tract	Tracking number should be filled	Medium		Only if shipping section exists
+TC-042	Fulfillment	Order Details Page	Select carrier dropdown		Carrier dropdown should open	Medium		Only if shipping section exists
+TC-043	Fulfillment	Order Details Page	Select carrier	Carrier: UPS	Carrier should be selected	Medium		Only if shipping section exists
+TC-044	Fulfillment	Order Details Page	Click Add button		Tracking details should be added	Medium		Only if shipping section exists
+TC-045	Fulfillment	Order Details Page	Click Save button		Tracking should be saved	Medium		Only if shipping section exists
+TC-046	Fulfillment	Order Details Page	Click Save Shipping button		Shipping details should be saved	Medium		Only if shipping section exists
+TC-047	Fulfillment	Order Details Page	Click Fulfillment button again		Fulfillment menu should open	High		
+TC-048	Fulfillment	Order Details Page	Click Mark Shipping In Transit button (if available)		Confirmation dialog should appear	Medium		This step may be skipped for D2C orders
+TC-049	Fulfillment	Order Details Page	Click Yes button in confirmation dialog		Shipping should be marked as in transit	Medium		Only if Mark Shipping In Transit button exists
+TC-050	Fulfillment	Order Details Page	Click Fulfillment button (final)		Fulfillment menu should open	High		
+TC-051	Fulfillment	Order Details Page	Click close button		Fulfillment dialog should close	Low		
+
